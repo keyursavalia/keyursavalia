@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hii, I'm Keyur! 😊
 
-<!--
-**keyursavalia/keyursavalia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+a MS-CS student specializing in **iOS Development**.
 
-Here are some ideas to get you started:
+Currently, I am looking for full-time opportunities starting June 2026.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Technical Stack & Tools
+
+* **Programming:** Swift, Objective-C, SQL
+* **UI Frameworks:** UIKit, SwiftUI
+* **Architecture:** MVC, MVVM, Viper
+* **Data & Network:** SwiftData, Core Data, URLSession, Codable
+* **Testing & Quality:** XCTest, XCUITest, TDD/BDD
+* **DevOps & Tools:** XCode, GitHub Actions, CocoaPods
